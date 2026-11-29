@@ -1,0 +1,34 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+*.class
+
+# Uploaded inspection photos
+**/uploads/photos/
+
+# Frontend dependencies
+**/node_modules/
+
+# Frontend build output
+**/dist/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local project files
+/uploads/
+/.vscode/

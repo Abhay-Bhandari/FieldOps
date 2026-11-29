@@ -1,0 +1,11 @@
+
+{
+  "name": "FieldOps - Field Service Management",
+  "short_name": "FieldOps",
+  "description": "Offline-first field service management application",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb"
+}
